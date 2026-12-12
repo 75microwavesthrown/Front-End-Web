@@ -1,1 +1,148 @@
+ok i finally joined this class yay
+
+OBSERVATIONS I MADE MY FIRST TIME SEEING THIS
+
+- i was very lost at first.. i had NO idea on how to change anything adn was just trying to copy what i saw online but i failed really bad... i got to go back to the 
+basics since im not a IMA major and never used any of this before, so I didnt really do the same assignments as everyone else this week.
+
+starting off with html was weird after coming from c#... i felt it was easy and hard at the same time. i basically had to throw out all my knowledge and relearn things
+i tried to make this but its kinda eh
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #121212;
+  color: #f2f2f2;
+  font-family: "Courier New", Courier, monospace;
+  line-height: 1.45;
+  max-width: 720px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  border: 4px solid #ff3b30; 
+}
+
+header {
+  background-color: #ffcc00; 
+  color: #000000;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  border: 3px solid #000000;
+}
+
+.label {
+  display: inline-block;
+  background-color: #000000;
+  color: #ffcc00;
+  font-weight: bold;
+  font-size: 0.85rem;
+  padding: 0.25rem 0.6rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 0.75rem;
+}
+
+h1 {
+  font-family: Impact, "Arial Black", sans-serif;
+  font-size: 2.75rem;
+  line-height: 1;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  margin-bottom: 0.5rem;
+}
+
+.subtitle {
+  font-weight: bold;
+  text-transform: uppercase;
+  font-size: 0.95rem;
+  border-top: 2px solid #000000;
+  padding-top: 0.5rem;
+}
+
+section {
+  margin-bottom: 2rem;
+  padding: 1.25rem;
+  background-color: #1c1c1e;
+  border: 1px solid #3a3a3c;
+}
+
+h2 {
+  background-color: #ff3b30;
+  color: #ffffff;
+  display: inline-block;
+  font-size: 0.9rem;
+  padding: 0.2rem 0.6rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  margin-bottom: 1rem;
+}
+
+p {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+.details {
+  border-left: 6px solid #ffcc00;
+}
+
+.details ul {
+  list-style-type: square;
+  padding-left: 1.5rem;
+}
+
+.details li {
+  font-weight: bold;
+  color: #ffcc00;
+  margin-bottom: 0.5rem;
+}
+
+blockquote {
+  margin: 2rem 0;
+  padding: 1.25rem;
+  border: 2px dashed #ff3b30;
+  background-color: #241414;
+  color: #ff8a80;
+  font-weight: bold;
+  text-transform: uppercase;
+  font-size: 0.95rem;
+}
+
+.instructions {
+  border: 2px solid #f2f2f2;
+}
+
+.action {
+  display: block;
+  text-align: center;
+  margin-top: 1.25rem;
+  padding: 1rem;
+  background-color: #ff3b30;
+  color: #ffffff;
+  font-weight: bold;
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  border: 2px solid #ffffff;
+}
+
+.action:hover {
+  background-color: #ffcc00;
+  color: #000000;
+  border-color: #000000;
+}
+
+footer {
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 2px solid #3a3a3c;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: #8e8e93;
+  text-align: right;
+}
 
